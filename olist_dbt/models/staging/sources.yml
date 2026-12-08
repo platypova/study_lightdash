@@ -1,0 +1,15 @@
+version: 2
+
+sources:
+  - name: raw              # имя источника, его мы будем писать в source('raw', ...)
+    schema: raw            # в ClickHouse «схема» это база данных; наши сырые таблицы лежат в базе raw
+    tables:                # список таблиц, которые мы загрузили из CSV
+      - name: customers
+      - name: geolocation
+      - name: order_items
+      - name: order_payments
+      - name: order_reviews
+      - name: orders
+      - name: products
+      - name: sellers
+      - name: product_category_name_translation

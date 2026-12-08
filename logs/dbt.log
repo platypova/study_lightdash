@@ -1,0 +1,58 @@
+[0m23:07:09.873451 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77cc21789a90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77cc235a8a50>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77cc1ff7f890>]}
+
+
+============================== 23:07:09.876821 | cc13e636-b839-4d93-b84a-408cff174083 ==============================
+[0m23:07:09.876821 [info ] [MainThread]: Running with dbt=1.12.8
+[0m23:07:09.877433 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'empty': 'None', 'version_check': 'True', 'target_path': 'None', 'partial_parse': 'True', 'introspect': 'True', 'log_format': 'default', 'use_colors': 'True', 'send_anonymous_usage_stats': 'True', 'invocation_command': 'dbt init olist_dbt', 'hints_enabled': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'fail_fast': 'False', 'cache_selected_only': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'warn_error': 'None', 'debug': 'False', 'maximum_seed_size_mib': '1', 'write_json': 'True', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': 'logs', 'log_cache_events': 'False', 'profiles_dir': '/home/polina-latypova/.dbt'}
+[0m23:07:09.888254 [info ] [MainThread]: Creating dbt configuration folder at /home/polina-latypova/.dbt
+[0m23:07:09.889648 [debug] [MainThread]: Starter project path: /home/polina-latypova/study_lightdash/.venv/lib/python3.14/site-packages/dbt/include/starter_project
+[0m23:07:09.892776 [info ] [MainThread]: Setting up your profile.
+[0m23:07:30.512318 [info ] [MainThread]: No sample profile found for clickhouse.
+[0m23:07:30.513395 [info ] [MainThread]: Running dbt debug to validate the project...
+[0m23:07:30.513870 [info ] [MainThread]: dbt version: 1.12.8
+[0m23:07:30.514188 [info ] [MainThread]: python version: 3.14.4
+[0m23:07:30.514489 [info ] [MainThread]: python path: /home/polina-latypova/study_lightdash/.venv/bin/python3
+[0m23:07:30.514802 [info ] [MainThread]: os info: Linux-7.0.0-44-generic-x86_64-with-glibc2.43
+[0m23:07:30.515121 [info ] [MainThread]: Using profiles dir at /home/polina-latypova/.dbt
+[0m23:07:30.515418 [info ] [MainThread]: Using profiles.yml file at /home/polina-latypova/.dbt/profiles.yml
+[0m23:07:30.515723 [info ] [MainThread]: Using dbt_project.yml file at /home/polina-latypova/study_lightdash/olist_dbt/dbt_project.yml
+[0m23:07:30.628116 [info ] [MainThread]: Configuration:
+[0m23:07:30.628518 [info ] [MainThread]:   profiles.yml file [[31mERROR not found[0m]
+[0m23:07:30.628835 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m23:07:30.629134 [info ] [MainThread]: Required dependencies:
+[0m23:07:30.629457 [debug] [MainThread]: Executing "git --help"
+[0m23:07:30.642237 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m23:07:30.642695 [debug] [MainThread]: STDERR: "b''"
+[0m23:07:30.643007 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m23:07:30.643334 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m23:07:30.643668 [info ] [MainThread]: [31m1 check failed:[0m
+[0m23:07:30.643989 [info ] [MainThread]: dbt looked for a profiles.yml file in /home/polina-latypova/.dbt/profiles.yml, but did
+not find one. For more information on configuring your profile, consult the
+documentation:
+
+https://docs.getdbt.com/docs/configure-your-profile
+
+
+[0m23:07:30.644354 [info ] [MainThread]: Your new dbt project "olist_dbt" was created!
+Initialized new project in /home/polina-latypova/study_lightdash/olist_dbt/olist_dbt
+
+For more information on how to configure the profiles.yml file,
+please consult the dbt documentation here:
+
+  https://docs.getdbt.com/docs/configure-your-profile
+
+One more thing:
+
+Need help? Don't hesitate to reach out to us via GitHub issues or on Slack:
+
+  https://community.getdbt.com/
+
+Happy modeling!
+
+[0m23:07:30.644703 [info ] [MainThread]: [31mYour profile may need adjustments. You can find the logs of `dbt debug` above[0m
+[0m23:07:30.646236 [debug] [MainThread]: Resource report: {"command_name": "init", "command_success": true, "command_wall_clock_time": 20.864038, "process_in_blocks": "2984", "process_kernel_time": 0.091955, "process_mem_max_rss": "123308", "process_out_blocks": "72", "process_user_time": 1.776149}
+[0m23:07:30.646739 [debug] [MainThread]: Command `dbt init` succeeded at 23:07:30.646634 after 20.86 seconds
+[0m23:07:30.647090 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77cc201a2780>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77cc1fd6bd10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77cc1fef47c0>]}
+[0m23:07:30.647461 [debug] [MainThread]: Flushing usage events
+[0m23:07:32.369656 [debug] [MainThread]: An error was encountered while trying to flush usage events

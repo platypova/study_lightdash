@@ -1,0 +1,15 @@
+version: 2
+
+models:
+  - name: stg_orders
+    description: "Заказы Olist: одна строка на заказ, колонки переименованы."
+    columns:
+      - name: order_id
+        description: "Уникальный идентификатор заказа."
+        tests:
+          - unique        # в колонке нет дубликатов
+          - not_null      # в колонке нет пустых значений
+      - name: customer_id
+        description: "Идентификатор клиента для этого заказа."
+        tests:
+          - not_null
